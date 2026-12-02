@@ -9,7 +9,7 @@ This catalog brings together my hands-on projects, technical experiments, and on
 - [Data Engineering](#data-engineering)
 - [Software Engineering](#software-engineering)
 
-**Status legend** · 🟢 Completed · 🟡 In Progress · 🔵 Experimental · ⚪ On Hold · ⚫ Archived
+**Status legend** · 🟢 Completed · 🟡 Experimenting/In Progress
 
 Completed means the documented functionality and learning objectives have been met.
 
@@ -27,11 +27,14 @@ Completed means the documented functionality and learning objectives have been m
 
 | Project | Description | Tech Stack | Learning Focus | Status |
 | --- | --- | --- | --- | --- |
+| [Reviewie](https://github.com/lordyestalani/reviewie-app) | Turns PDF readings into study cards and quizzes with source citations, offline review, and optional AI feedback. | ![Svelte][tech-svelte] ![TypeScript][tech-typescript] ![PDF.js][tech-pdf-js]<br>![IndexedDB][tech-indexeddb] ![Cloudflare Workers][tech-cloudflare-workers]<br>![Workers AI][tech-workers-ai] ![Cloudflare Durable Objects][tech-cloudflare-durable-objects] | Browser-local PDF processing and persistence, source-grounded generation, and hosted inference quotas. | 🟡 Experimenting/In Progress |
 | [Scientific Calculator](https://github.com/lordyestalani/Scientific-Calculator) | Implements arithmetic, powers, roots, logarithms, and trigonometry across four command-line and browser implementations. | ![Python][tech-python] ![JavaScript][tech-javascript] ![TypeScript][tech-typescript]<br>![C#][tech-csharp] ![.NET][tech-dotnet] ![HTML][tech-html] | Input validation, math domain errors, numeric types, and floating-point behavior across languages. | 🟢 Completed |
 | [Simple FastAPI Demo](https://github.com/lordyestalani/Simple-FastAPI-Demo) | Creates, reads, updates, and deletes to-do items through a REST API with in-memory storage. | ![Python][tech-python] ![FastAPI][tech-fastapi] ![Pydantic][tech-pydantic]<br>![Uvicorn][tech-uvicorn] ![Swagger UI][tech-swagger-ui] | Route design, JSON request validation, HTTP status codes, and manual API testing. | 🟢 Completed |
 
 [tech-apache-airflow]: https://img.shields.io/badge/Apache%20Airflow-E6E6E6?style=flat-square&logo=apacheairflow&logoColor=black
 [tech-aws-ec2]: https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat-square
+[tech-cloudflare-durable-objects]: https://img.shields.io/badge/Cloudflare%20Durable%20Objects-F38020?style=flat-square&logo=cloudflare&logoColor=white
+[tech-cloudflare-workers]: https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=black
 [tech-csharp]: https://img.shields.io/badge/C%23-239120?style=flat-square
 [tech-databricks-jobs]: https://img.shields.io/badge/Databricks%20Jobs-FF3621?style=flat-square&logo=databricks&logoColor=white
 [tech-dbt]: https://img.shields.io/badge/dbt-FF694B?style=flat-square
@@ -42,17 +45,21 @@ Completed means the documented functionality and learning objectives have been m
 [tech-fastapi]: https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white
 [tech-github-actions]: https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white
 [tech-html]: https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white
+[tech-indexeddb]: https://img.shields.io/badge/IndexedDB-5145CD?style=flat-square
 [tech-javascript]: https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black
 [tech-open-meteo]: https://img.shields.io/badge/Open--Meteo-3175C2?style=flat-square
 [tech-pandas]: https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white
 [tech-parquet]: https://img.shields.io/badge/Parquet-50ABF1?style=flat-square
+[tech-pdf-js]: https://img.shields.io/badge/PDF.js-D04439?style=flat-square
 [tech-postgresql]: https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white
 [tech-power-bi]: https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square
 [tech-pydantic]: https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white
 [tech-python]: https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white
 [tech-react]: https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black
 [tech-spark-sql]: https://img.shields.io/badge/Spark%20SQL-E25A1C?style=flat-square&logo=apachespark&logoColor=white
+[tech-svelte]: https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white
 [tech-swagger-ui]: https://img.shields.io/badge/Swagger%20UI-85EA2D?style=flat-square&logo=swagger&logoColor=black
 [tech-typescript]: https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white
 [tech-unity-catalog]: https://img.shields.io/badge/Unity%20Catalog-FF3621?style=flat-square
 [tech-uvicorn]: https://img.shields.io/badge/Uvicorn-499848?style=flat-square
+[tech-workers-ai]: https://img.shields.io/badge/Workers%20AI-BF5700?style=flat-square

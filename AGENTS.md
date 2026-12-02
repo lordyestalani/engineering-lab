@@ -21,12 +21,9 @@ Keep this repository a Markdown index of standalone public engineering projects.
 | Status | Evidence |
 | --- | --- |
 | 🟢 Completed | The intended functionality and learning objectives have been achieved. Optional future improvements are compatible with completion. |
-| 🟡 In Progress | The maintainer or project documentation identifies ongoing work toward a current scope or milestone. |
-| 🔵 Experimental | The project is documented as a prototype, feasibility test, or ongoing technical exploration. |
-| ⚪ On Hold | The maintainer or project documentation explicitly records a pause. |
-| ⚫ Archived | GitHub marks the repository archived or the maintainer explicitly records its archival. |
+| 🟡 Experimenting/In Progress | The maintainer or project documentation identifies active development, prototyping, or ongoing technical exploration. |
 
-Use the exact label and emoji from the legend. Base the status on documentation and implementation, using GitHub archive metadata when applicable. Commit activity alone cannot establish a project's status. When the evidence is inconclusive, flag the project and missing evidence for owner confirmation. Keep any proposed status explicitly marked as provisional in local review, and resolve uncertainty before publishing the entry.
+Use the exact label and corresponding emoji from the legend. Base the status on documentation and implementation. Commit activity alone cannot establish a project's status. When the evidence is inconclusive, flag the project and missing evidence for owner confirmation. Keep any proposed status explicitly marked as provisional in local review, and resolve uncertainty before publishing the entry.
 
 ## Maintain the profile README
 
