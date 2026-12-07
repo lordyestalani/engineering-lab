@@ -2,7 +2,7 @@
 
 *Learning in public, one experiment at a time.*
 
-This catalog brings together my hands-on projects, technical experiments, and ongoing engineering learning. Each entry links to its standalone repository and summarizes what I built, what I used, and what I practiced.
+My hands-on projects cover data pipelines, reporting, and application development. Each entry links to its standalone repository and summarizes what it does, the technologies it uses, and the engineering concepts I’m practicing.
 
 ## Contents
 
@@ -28,6 +28,7 @@ Completed means the documented functionality and learning objectives have been m
 | Project | Description | Tech Stack | Learning Focus | Status |
 | --- | --- | --- | --- | --- |
 | [Reviewie](https://github.com/lordyestalani/reviewie-app) | Turns PDF readings into study cards and quizzes with source citations, offline review, and optional AI feedback. | ![Svelte][tech-svelte] ![TypeScript][tech-typescript]<br>![PDF.js][tech-pdf-js] ![IndexedDB][tech-indexeddb]<br>![Cloudflare Workers][tech-cloudflare-workers]<br>![Workers AI][tech-workers-ai]<br>![Cloudflare Durable Objects][tech-cloudflare-durable-objects] | Browser-local PDF processing and persistence, source-grounded generation, and hosted inference quotas. | 🟡 Experimenting/In Progress |
+| [Hedwig](https://github.com/lordyestalani/hedwig) | Single-room chat project with a REST API for posting messages and reading recent in-memory history. | ![Python][tech-python] ![FastAPI][tech-fastapi]<br>![Pydantic][tech-pydantic] ![Uvicorn][tech-uvicorn] | Request validation and message history, with Kafka and WebSocket delivery planned. | 🟡 Experimenting/In Progress |
 | [Scientific Calculator](https://github.com/lordyestalani/Scientific-Calculator) | Implements arithmetic, powers, roots, logarithms, and trigonometry across four command-line and browser implementations. | ![Python][tech-python] ![JavaScript][tech-javascript]<br>![TypeScript][tech-typescript] ![HTML][tech-html]<br>![C#][tech-csharp] ![.NET][tech-dotnet] | Input validation, math domain errors, numeric types, and floating-point behavior across languages. | 🟢 Completed |
 | [Simple FastAPI Demo](https://github.com/lordyestalani/Simple-FastAPI-Demo) | Creates, reads, updates, and deletes to-do items through a REST API with in-memory storage. | ![Python][tech-python] ![FastAPI][tech-fastapi]<br>![Pydantic][tech-pydantic] ![Uvicorn][tech-uvicorn]<br>![Swagger UI][tech-swagger-ui] | Route design, JSON request validation, HTTP status codes, and manual API testing. | 🟢 Completed |
 
